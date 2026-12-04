@@ -2,8 +2,9 @@
 
 ## v7.26.0
 
-* Updated: `CreateSession` and `UpdateRecoveryOTP` take `TokenId` in place of `UserId`; pass the token's `$id`
-* Updated: Token creation docs no longer say the response reveals an existing account's ID
+* Updated: `CreateSession` and `UpdateRecoveryOTP` take `TokenId` in place of `UserId`. Token creation returned the existing account's ID, revealing whether an email or phone was registered; tokens are now redeemed by their own `Id`
+* Migrate: pass the token's `Id` where you passed the user ID; existing calls still compile. Magic URL and OAuth2 redirects add a `tokenId` query parameter
+* Note: the server still accepts `userId`, so older SDK versions keep working
 
 ## v7.25.1
 
