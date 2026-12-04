@@ -1,5 +1,10 @@
 # Change Log
 
+## v7.26.0
+
+* Updated: `CreateSession` and `UpdateRecoveryOTP` take `TokenId` in place of `UserId`; pass the token's `$id`
+* Updated: Token creation docs no longer say the response reveals an existing account's ID
+
 ## v7.25.1
 
 * Fixed: examples pass an empty `[]string{}` instead of the invalid `"example"` placeholder
