@@ -18,7 +18,7 @@ func main() {
 	service := account.New(client)
 
 	response, err := service.CreateSession(
-		"<USER_ID>",
+		"<TOKEN_ID>",
 		"<SECRET>",
 	)
 	fmt.Println(response, err)

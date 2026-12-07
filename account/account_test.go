@@ -1887,7 +1887,7 @@ func TestAccount(t *testing.T) {
 
 		srv := New(newTestClient(ts))
 
-		_, err := srv.UpdateRecoveryOTP("<USER_ID>", "<SECRET>", "password")
+		_, err := srv.UpdateRecoveryOTP("<TOKEN_ID>", "<SECRET>", "password")
 		if err != nil {
 			t.Errorf("Method UpdateRecoveryOTP failed: %v", err)
 		}
@@ -2358,7 +2358,7 @@ func TestAccount(t *testing.T) {
 
 		srv := New(newTestClient(ts))
 
-		_, err := srv.CreateSession("<USER_ID>", "<SECRET>")
+		_, err := srv.CreateSession("<TOKEN_ID>", "<SECRET>")
 		if err != nil {
 			t.Errorf("Method CreateSession failed: %v", err)
 		}

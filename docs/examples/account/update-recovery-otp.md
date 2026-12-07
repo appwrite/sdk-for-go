@@ -18,7 +18,7 @@ func main() {
 	service := account.New(client)
 
 	response, err := service.UpdateRecoveryOTP(
-		"<USER_ID>",
+		"<TOKEN_ID>",
 		"<SECRET>",
 		"password",
 	)
